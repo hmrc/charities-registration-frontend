@@ -73,7 +73,7 @@
         <div class="@Css.currencyInputCssClass @Css.bodyCssClass">
             <div class="@Css.currencyInputInnerCssClass">
                 <span class="@Css.currencyInputUnitCssClass">&pound;</span>
-                <input class="@govukToClasses(Css.currencyInputCssClass, Css.inputWidth10CssClass, Css.currencyInputInnerInputCssClass, classes.fold("")(x => x), if(form(id).hasErrors) Css.inputErrorCssClass else "")" @attrs>
+                <input class="@govukToClasses(Css.inputCssClass, Css.inputWidth10CssClass, Css.currencyInputInnerInputCssClass, classes.fold("")(x => x), if(form(id).hasErrors) Css.inputErrorCssClass else "")" @attrs>
             </div>
         </div>
     }

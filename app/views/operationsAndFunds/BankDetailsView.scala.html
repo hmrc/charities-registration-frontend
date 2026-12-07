@@ -55,7 +55,7 @@ link: components.link
                 @messages("bankDetails.accountName.hint")
             </div>
             <div class="@Css.labelCssClass">@charityName</div>
-            <div class="Css.fontSize19Class">
+            <div class="@Css.fontSize19Class">
                 <a id="changeLink" class="@Css.linkCssClass" href="@{controllers.contactDetails.routes.CharityNameController.onPageLoad(PlaybackMode).url}">
                     @messages("site.edit")<span class="@Css.visuallyHiddenCssClass">@messages("bankDetails.accountName")</span>
                 </a>

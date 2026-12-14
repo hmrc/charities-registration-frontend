@@ -2,13 +2,13 @@ import sbt.*
 
 object AppDependencies {
 
-  private lazy val mongoHmrcVersion     = "2.14.0"
-  private lazy val bootstrapPlayVersion = "10.9.0"
+  private lazy val mongoHmrcVersion     = "2.15.0"
+  private lazy val bootstrapPlayVersion = "10.10.0"
 
   private lazy val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc.mongo" %% "hmrc-mongo-play-30"         % mongoHmrcVersion,
     "uk.gov.hmrc"       %% "bootstrap-frontend-play-30" % bootstrapPlayVersion,
-    "uk.gov.hmrc"       %% "play-frontend-hmrc-play-30" % "13.18.0"
+    "uk.gov.hmrc"       %% "play-frontend-hmrc-play-30" % "13.19.0"
   )
 
   private lazy val test: Seq[ModuleID] = Seq(
